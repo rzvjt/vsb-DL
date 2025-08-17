@@ -1,0 +1,25 @@
+env/
+.env/
+.pyenv/
+
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+.tmp/
+.old/
+.data/
+
+# Training artifacts
+*.keras
+*.h5
+*.pt
+*.onnx
+runs/
+
+Thumbs.db
+*~
+*.swp
+*.swo
+*.bak
+*.tmp

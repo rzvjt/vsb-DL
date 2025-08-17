@@ -1,0 +1,51 @@
+# Jupyter
+jupyter
+ipykernel
+ipywidgets                  # tqdm.notebook progress bars
+
+# Core
+numpy
+pandas
+pyarrow                     # pd.read_feather (dl04)
+scipy
+scikit-learn
+requests
+tqdm
+
+# Plotting
+matplotlib
+seaborn
+plotly                      # dl11
+pydot                       # tf.keras.utils.plot_model (dl07), also needs system graphviz
+
+# TensorFlow / Keras (dl00-dl11)
+tensorflow[and-cuda]; sys_platform == "linux"
+tensorflow; sys_platform != "linux"
+tf-keras                    # Keras 2, needed by the TensorFlow models in transformers (dl09)
+attention                   # Attention layer (dl08)
+
+# PyTorch (dl00, dl05, projects)
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch
+torchvision
+
+# Hugging Face (dl09, projects/text_cls)
+transformers<5              # dl09 uses TFAutoModel* and keras_callbacks, removed in v5
+datasets
+evaluate
+huggingface_hub[hf_xet]
+
+# YOLO (dl10)
+ultralytics
+onnx                        # export to ONNX
+onnxslim
+onnxruntime-gpu             # inference with the exported ONNX models
+
+# Images
+pillow
+scikit-image
+opencv-python
+
+# Text
+nltk
+textblob
